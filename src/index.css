@@ -1,0 +1,13 @@
+body {
+  background: linear-gradient(to right, #1f1c2c, #928dab);
+  color: white;
+}
+
+.movie-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
